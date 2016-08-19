@@ -1,0 +1,1 @@
+The personal chest can only be opened by the person who placed it. I will try to make is so that it can not be destroyed by anyone else.
